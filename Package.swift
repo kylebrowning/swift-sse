@@ -5,8 +5,8 @@ import PackageDescription
 let package = Package(
     name: "swift-sse",
     platforms: [
-        .macOS("26.2"),
-        .iOS("26.2"),
+        .macOS("27.0"),
+        .iOS("27.0"),
     ],
     products: [
         .library(name: "SSE", targets: ["SSE"]),
@@ -21,7 +21,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/apple/swift-http-types.git", from: "1.7.0"),
-        .package(url: "https://github.com/vapor/vapor.git", from: "5.0.0-beta.4"),
+        .package(url: "https://github.com/vapor/vapor.git", from: "5.0.0-beta.5"),
         .package(url: "https://github.com/hummingbird-project/hummingbird.git", from: "2.0.0"),
         // Only the Hummingbird tests use AsyncHTTPClient. They use it to read a response as a stream.
         .package(url: "https://github.com/swift-server/async-http-client.git", from: "1.24.0"),

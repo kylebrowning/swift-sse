@@ -13,12 +13,15 @@ The core of the `SSE` module imports no web framework. A package trait adds the 
 
 | swift-sse | Vapor | Hummingbird | Swift | Platforms |
 |-----------|-------|-------------|-------|-----------|
-| 2.x | 5.0.0-beta.4+ | 2.0.0+ | 6.4 with Vapor, 6.2 with Hummingbird | macOS 26.2, iOS 26.2 |
+| 3.x | 5.0.0-beta.5+ | 2.0.0+ | 6.4 with Vapor, 6.2 with Hummingbird | macOS 27, iOS 27 |
+| 2.x | 5.0.0-beta.4 | 2.0.0+ | 6.4 with Vapor, 6.2 with Hummingbird | macOS 26.2, iOS 26.2 |
 | 1.x | 4.121.3+ | Not supported | 6.0 | macOS 10.15, iOS 13 |
 
-The Vapor API is the same in 1.x and 2.x. Vapor code for 1.x compiles on 2.x with no changes.
+The Vapor API is the same in 1.x, 2.x and 3.x. Vapor code for 1.x compiles on 2.x and 3.x with no changes.
 
-Vapor 5 sets the platform minimums for 2.x. These minimums also apply when you enable only the `Hummingbird` trait.
+Version 3.0.0 changes only the platform minimums. Vapor 5.0.0-beta.5 needs macOS 27 and iOS 27. If you stay on Vapor 5.0.0-beta.4, use 2.x.
+
+Vapor 5 sets the platform minimums for 2.x and 3.x. These minimums also apply when you enable only the `Hummingbird` trait.
 
 Vapor 5 needs Swift 6.4. If you enable only the `Hummingbird` trait, the package builds with Swift 6.2 or later.
 
@@ -30,7 +33,7 @@ Add `swift-sse` to your `Package.swift`. The `Vapor` trait is the default.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/kylebrowning/swift-sse.git", from: "2.0.0-beta"),
+    .package(url: "https://github.com/kylebrowning/swift-sse.git", from: "3.0.0"),
 ],
 targets: [
     .target(name: "App", dependencies: [
@@ -47,7 +50,7 @@ Enable the `Hummingbird` trait. A trait list replaces the default trait, so Swif
 dependencies: [
     .package(
         url: "https://github.com/kylebrowning/swift-sse.git",
-        from: "2.0.0-beta",
+        from: "3.0.0",
         traits: ["Hummingbird"]
     ),
 ],
